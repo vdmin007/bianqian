@@ -1,0 +1,17 @@
+node_modules/
+dist/
+release/
+electron-v37-extract/
+electron-v37.zip
+electron.asar
+electron-37.10.3.tgz
+dist-electron/
+.DS_Store
+*.log
+.env
+.env.local
+*.dmg
+DailyClean-Final/
+DailyClean-Installer/
+DailyClean-Release/
+DailyClean-Launcher/
